@@ -215,7 +215,7 @@ export default function SheryiansLanding() {
                   <ul className="space-y-3 mb-8">
                     {plan.features.map((feature, j) => (
                       <li key={j} className="flex items-start gap-2 text-sm text-gray-400">
-                        <Check className="h-4 w-4 text-blue-500 mt-0.5 flex-shrink-0" />
+                        <Check className="h-4 w-4 text-blue-500 mt-0.5 shrink-0" />
                         <span>{feature}</span>
                       </li>
                     ))}

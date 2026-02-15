@@ -107,7 +107,7 @@ function AnimatedTooltip({
       </TooltipTrigger>
       <TooltipContent variant={variant} side={side} className={className}>
         <div className="flex items-center gap-2">
-          {icon && <span className="flex-shrink-0">{icon}</span>}
+          {icon && <span className="shrink-0">{icon}</span>}
           <span>{content}</span>
         </div>
       </TooltipContent>

@@ -297,35 +297,35 @@ export default function PremiumPage() {
             <div className="text-sm text-muted-foreground mb-6">forever</div>
             <ul className="space-y-3 mb-6">
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span>3 custom courses</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span>1 YouTube course</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span>1 Studio course</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span>1 Offline download</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span>Basic gamification</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-red-500 mt-0.5 flex-shrink-0">✕</span>
+                <span className="text-red-500 mt-0.5 shrink-0">✕</span>
                 <span className="text-muted-foreground">Curriculum access</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-red-500 mt-0.5 flex-shrink-0">✕</span>
+                <span className="text-red-500 mt-0.5 shrink-0">✕</span>
                 <span className="text-muted-foreground">Engineering courses</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-red-500 mt-0.5 flex-shrink-0">✕</span>
+                <span className="text-red-500 mt-0.5 shrink-0">✕</span>
                 <span className="text-muted-foreground">Advanced features</span>
               </li>
             </ul>
@@ -349,31 +349,31 @@ export default function PremiumPage() {
             <div className="text-sm text-muted-foreground mb-6">per month</div>
             <ul className="space-y-3 mb-6">
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Unlimited custom courses</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Unlimited YouTube courses</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Unlimited Studio courses</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Full curriculum (LKG-12)</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Engineering courses</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">All advanced features</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Priority support</span>
               </li>
             </ul>
@@ -438,27 +438,27 @@ export default function PremiumPage() {
             </div>
             <ul className="space-y-3 mb-6">
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">All Premium features</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">50% discount</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Valid .edu email required</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Student ID verification</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Classroom integration</span>
               </li>
               <li className="flex items-start gap-2">
-                <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                <Check className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
                 <span className="font-semibold">Bulk licensing available</span>
               </li>
             </ul>

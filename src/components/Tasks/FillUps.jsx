@@ -125,7 +125,7 @@ const FillUps = ({ task, roadmapId, chapterNumber }) => {
             {isAnswered && (
               <div>
                 <div className="flex items-center mt-4">
-                  <div className="flex-shrink-0 mr-3">
+                  <div className="shrink-0 mr-3">
                     {isCorrect ? (
                       <CheckCircle className="h-6 w-6 text-green-500" />
                     ) : (

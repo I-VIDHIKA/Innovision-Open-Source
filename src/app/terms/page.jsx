@@ -21,19 +21,19 @@ export default function TermsOfService() {
           <h2 className="text-2xl font-bold mb-4">The Short Version</h2>
           <div className="space-y-3 text-muted-foreground">
             <div className="flex items-start gap-3">
-              <CheckCircle className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+              <CheckCircle className="w-5 h-5 text-primary mt-1 shrink-0" />
               <p>Be respectful to others and don't cheat the system</p>
             </div>
             <div className="flex items-start gap-3">
-              <CheckCircle className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+              <CheckCircle className="w-5 h-5 text-primary mt-1 shrink-0" />
               <p>You own your content, but we need permission to host it</p>
             </div>
             <div className="flex items-start gap-3">
-              <CheckCircle className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+              <CheckCircle className="w-5 h-5 text-primary mt-1 shrink-0" />
               <p>We own the platform and courses - please don't steal them</p>
             </div>
             <div className="flex items-start gap-3">
-              <CheckCircle className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+              <CheckCircle className="w-5 h-5 text-primary mt-1 shrink-0" />
               <p>Use InnoVision for learning, not for anything illegal or harmful</p>
             </div>
           </div>
@@ -103,35 +103,35 @@ export default function TermsOfService() {
             </p>
             <div className="space-y-3">
               <div className="flex items-start gap-3 p-4 bg-destructive/10 border border-destructive/20 rounded-lg">
-                <XCircle className="w-5 h-5 text-destructive mt-0.5 flex-shrink-0" />
+                <XCircle className="w-5 h-5 text-destructive mt-0.5 shrink-0" />
                 <div>
                   <strong className="text-foreground">Cheat or exploit:</strong>
                   <span className="text-muted-foreground"> Gaming the XP system, using bots, or hacking features</span>
                 </div>
               </div>
               <div className="flex items-start gap-3 p-4 bg-destructive/10 border border-destructive/20 rounded-lg">
-                <XCircle className="w-5 h-5 text-destructive mt-0.5 flex-shrink-0" />
+                <XCircle className="w-5 h-5 text-destructive mt-0.5 shrink-0" />
                 <div>
                   <strong className="text-foreground">Harass others:</strong>
                   <span className="text-muted-foreground"> No hate speech, bullying, or spam</span>
                 </div>
               </div>
               <div className="flex items-start gap-3 p-4 bg-destructive/10 border border-destructive/20 rounded-lg">
-                <XCircle className="w-5 h-5 text-destructive mt-0.5 flex-shrink-0" />
+                <XCircle className="w-5 h-5 text-destructive mt-0.5 shrink-0" />
                 <div>
                   <strong className="text-foreground">Steal content:</strong>
                   <span className="text-muted-foreground"> Don't copy courses or materials and claim them as yours</span>
                 </div>
               </div>
               <div className="flex items-start gap-3 p-4 bg-destructive/10 border border-destructive/20 rounded-lg">
-                <XCircle className="w-5 h-5 text-destructive mt-0.5 flex-shrink-0" />
+                <XCircle className="w-5 h-5 text-destructive mt-0.5 shrink-0" />
                 <div>
                   <strong className="text-foreground">Break stuff:</strong>
                   <span className="text-muted-foreground"> No hacking, DDoS attacks, or trying to break our systems</span>
                 </div>
               </div>
               <div className="flex items-start gap-3 p-4 bg-destructive/10 border border-destructive/20 rounded-lg">
-                <XCircle className="w-5 h-5 text-destructive mt-0.5 flex-shrink-0" />
+                <XCircle className="w-5 h-5 text-destructive mt-0.5 shrink-0" />
                 <div>
                   <strong className="text-foreground">Scrape data:</strong>
                   <span className="text-muted-foreground"> Don't use bots to extract content or user data</span>
@@ -186,7 +186,7 @@ export default function TermsOfService() {
             <h2 className="text-3xl font-bold mb-4">Disclaimers</h2>
             <div className="bg-yellow-500/10 border border-yellow-500/30 rounded-lg p-5 mb-4">
               <div className="flex items-start gap-3">
-                <AlertTriangle className="w-6 h-6 text-yellow-600 flex-shrink-0" />
+                <AlertTriangle className="w-6 h-6 text-yellow-600 shrink-0" />
                 <div>
                   <p className="font-semibold mb-2">Use at Your Own Risk</p>
                   <p className="text-sm text-muted-foreground m-0">

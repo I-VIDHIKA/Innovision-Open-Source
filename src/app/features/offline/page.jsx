@@ -114,7 +114,7 @@ export default function OfflinePage() {
           <Card className="bg-gradient-to-r from-yellow-500/10 to-orange-500/10 border-2 border-yellow-500/30 backdrop-blur-sm">
             <CardContent className="pt-6">
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center">
+                <div className="shrink-0 w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center">
                   <Crown className="h-6 w-6 text-black" />
                 </div>
                 <div className="flex-1">

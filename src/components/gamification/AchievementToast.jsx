@@ -87,7 +87,7 @@ export function showAchievementToast({
         `}
       >
         {/* Icon */}
-        <div className="flex-shrink-0 w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
+        <div className="shrink-0 w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
           <IconComponent className="h-7 w-7 text-white" />
         </div>
 
@@ -110,7 +110,7 @@ export function showAchievementToast({
 
         {/* XP Badge */}
         {xp > 0 && (
-          <div className="flex-shrink-0 bg-white/20 backdrop-blur-sm rounded-lg px-3 py-2 text-center">
+          <div className="shrink-0 bg-white/20 backdrop-blur-sm rounded-lg px-3 py-2 text-center">
             <div className="text-white font-bold text-lg">+{xp}</div>
             <div className="text-white/70 text-xs">XP</div>
           </div>

@@ -85,7 +85,7 @@ export default function CoursesPage() {
                   <CardHeader>
                     <CardTitle className="flex items-start justify-between">
                       <span className="line-clamp-2">{course.title}</span>
-                      <div className="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center flex-shrink-0 ml-2">
+                      <div className="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center shrink-0 ml-2">
                         <BookOpen className="h-5 w-5 text-blue-500" />
                       </div>
                     </CardTitle>

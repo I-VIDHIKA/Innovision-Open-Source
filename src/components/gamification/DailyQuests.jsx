@@ -230,7 +230,7 @@ export default function DailyQuests({ userId }) {
                 )}
 
                 {quest.claimed && (
-                  <CheckCircle2 className="h-5 w-5 text-green-500 flex-shrink-0" />
+                  <CheckCircle2 className="h-5 w-5 text-green-500 shrink-0" />
                 )}
               </div>
             </div>

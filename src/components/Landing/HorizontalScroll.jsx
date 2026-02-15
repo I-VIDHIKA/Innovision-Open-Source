@@ -59,7 +59,7 @@ const HorizontalScroll = ({ children, className = "" }) => {
 
 // Individual scroll item
 export const HorizontalScrollItem = ({ children, className = "" }) => (
-  <div className={`flex-shrink-0 w-[80vw] md:w-[60vw] lg:w-[40vw] ${className}`}>
+  <div className={`shrink-0 w-[80vw] md:w-[60vw] lg:w-[40vw] ${className}`}>
     {children}
   </div>
 );

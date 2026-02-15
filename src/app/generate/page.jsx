@@ -689,7 +689,7 @@ Return valid JSON only.`;
               {!premiumStatus.isPremium && (
                 <div className="mb-6 p-4 bg-gradient-to-r from-yellow-500/10 to-orange-500/10 border border-yellow-500/20 rounded-lg">
                   <div className="flex items-start gap-3">
-                    <div className="flex-shrink-0 w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center">
+                    <div className="shrink-0 w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center">
                       <span className="text-black font-bold text-lg">★</span>
                     </div>
                     <div className="flex-1">
@@ -882,7 +882,7 @@ Return valid JSON only.`;
               {!premiumStatus.isPremium && (
                 <div className="mb-6 p-4 bg-gradient-to-r from-yellow-500/10 to-orange-500/10 border border-yellow-500/20 rounded-lg">
                   <div className="flex items-start gap-3">
-                    <div className="flex-shrink-0 w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center">
+                    <div className="shrink-0 w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center">
                       <span className="text-black font-bold text-lg">★</span>
                     </div>
                     <div className="flex-1">

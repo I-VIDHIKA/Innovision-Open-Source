@@ -21,19 +21,19 @@ export default function PrivacyPolicy() {
           <h2 className="text-2xl font-bold mb-4">The Short Version</h2>
           <div className="space-y-3 text-muted-foreground">
             <div className="flex items-start gap-3">
-              <CheckCircle className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+              <CheckCircle className="w-5 h-5 text-primary mt-1 shrink-0" />
               <p>We collect only what's needed to provide you with a great learning experience</p>
             </div>
             <div className="flex items-start gap-3">
-              <CheckCircle className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+              <CheckCircle className="w-5 h-5 text-primary mt-1 shrink-0" />
               <p>We never sell your personal data to third parties</p>
             </div>
             <div className="flex items-start gap-3">
-              <CheckCircle className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+              <CheckCircle className="w-5 h-5 text-primary mt-1 shrink-0" />
               <p>You have full control over your data - access, export, or delete anytime</p>
             </div>
             <div className="flex items-start gap-3">
-              <CheckCircle className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+              <CheckCircle className="w-5 h-5 text-primary mt-1 shrink-0" />
               <p>We use industry-standard encryption and security practices</p>
             </div>
           </div>
